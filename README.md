@@ -17,6 +17,8 @@ Unofficial, not affiliated with PiKVM. **Never tested with a real device yet.**
   and Reset are off by default (one option each), decided on a fresh read of
   the power LED, one per 30 s, never as a switch.
 
+PiKVM and its logo are trademarks of PiKVM LTD. This integration is unofficial and is not affiliated with, endorsed or sponsored by PiKVM LTD.
+
 ## Development
 
 ```bash

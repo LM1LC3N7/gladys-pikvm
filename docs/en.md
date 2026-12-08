@@ -5,6 +5,8 @@ through the local HTTPS API of the PiKVM (kvmd). Unofficial integration, not aff
 **Never tested with a real device**: written from the official API documentation
 (https://docs.pikvm.org/api/) and tested against a simulated PiKVM.
 
+PiKVM and its logo are trademarks of PiKVM LTD. This integration is unofficial and is not affiliated with, endorsed or sponsored by PiKVM LTD.
+
 ## What you get
 
 One device per PiKVM:

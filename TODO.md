@@ -14,6 +14,7 @@ Handoff document: what is done, what was decided, what comes next.
 
 ## Decisions
 
+- Logo/trademark (2026-12-08): official logo (logo_pikvm_black.svg) from the header of https://pikvm.org; no press kit or brand rules found; owner PiKVM LTD read in the footer (Copyright © 2018-2026 PiKVM LTD).
 - **Version 0.1.0** set by hand in `package.json`, `package-lock.json`, the
   manifest and the `docker_image` tag (`ghcr.io/lm1lc3n7/gladys-pikvm:0.1.0`);
   the first release (patch) gives 0.1.1.

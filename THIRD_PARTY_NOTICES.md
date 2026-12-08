@@ -15,3 +15,7 @@ This integration is distributed under the Apache License 2.0 (see `LICENSE`).
 ## Runtime dependency
 
 - `@gladysassistant/integration-sdk` (Apache-2.0), installed from npm.
+
+## Trademarks
+
+PiKVM and its logo are trademarks of PiKVM LTD. This integration is unofficial and is not affiliated with, endorsed or sponsored by PiKVM LTD.

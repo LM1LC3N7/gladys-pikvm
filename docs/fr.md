@@ -5,6 +5,8 @@ depuis Gladys, par l'API HTTPS locale du PiKVM (kvmd). Intégration non officiel
 **Jamais testé avec un vrai appareil** : écrit d'après la documentation officielle de l'API
 (https://docs.pikvm.org/api/) et testé contre un PiKVM simulé.
 
+PiKVM et son logo sont des marques de PiKVM LTD. Cette intégration est non officielle, sans lien avec PiKVM LTD ni approuvée par PiKVM LTD.
+
 ## Ce que vous obtenez
 
 Un appareil par PiKVM :
