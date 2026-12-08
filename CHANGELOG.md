@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-08
+
 ### Changed
 
 - Cover: the official logo of PiKVM (with its trademark notice)
@@ -42,6 +44,7 @@ the notes of the version's GitHub Release.
   tries keep the address, certificate and credentials of the PiKVM clicked.
 - 429/5xx pause (1 min to 6 h) kept in /data; the last read paces a restart.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-pikvm/compare/v0.1.2...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-pikvm/compare/v0.1.3...HEAD
+[0.1.3]: https://github.com/LM1LC3N7/gladys-pikvm/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-pikvm/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-pikvm/releases/tag/v0.1.1
